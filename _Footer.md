@@ -1,1 +1,2 @@
-For questions or support, contact us at [info@affine-health.io](mailto:info@affine-health.io) | [Affine Health](https://www.affine-health.io)
+**An Affine Health Product**
+[Website](https://www.affine-health.io) | [Contact Us](mailto:info@affine-health.io) | [Snowflake Marketplace](https://app.snowflake.com/marketplace)
